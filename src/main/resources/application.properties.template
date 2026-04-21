@@ -1,0 +1,5 @@
+# Claude API Configuration
+claude.api.key=your-api-key-here
+
+# Server Configuration (optional)
+server.port=8080
